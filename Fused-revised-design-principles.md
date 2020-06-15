@@ -8,7 +8,8 @@
 
 
 
-
+## Open considerations
+1. relationship to concept based models
 
 
 
