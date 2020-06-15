@@ -9,7 +9,7 @@
 
 
 ## Open considerations
-1. relationship to concept based models
+1. relationship to concept based models - how to model sense disambiguation under a headword?
 
 
 
