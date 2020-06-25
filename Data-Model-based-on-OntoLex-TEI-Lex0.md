@@ -108,3 +108,9 @@ This describes the common elements of the TEI-Lex0 and OntoLex-Lemon model and p
 * Attributes: Synonymy, hyponymy, hypernymy, meronymy, antonymy, related
 * Mapping to OntoLex: various LexInfo properties
 * Role in EDM: CrossReference
+
+## OntoLex specific variant
+
+This is the version mapped more directly to the OntoLex vocabulary
+
+[](https://john.mccr.ae/lexidma-ontolex.png)
