@@ -113,4 +113,4 @@ This describes the common elements of the TEI-Lex0 and OntoLex-Lemon model and p
 
 This is the version mapped more directly to the OntoLex vocabulary
 
-[](https://john.mccr.ae/lexidma-ontolex.png)
+![](https://john.mccr.ae/lexidma-ontolex.png)
