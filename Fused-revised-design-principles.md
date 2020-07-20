@@ -9,7 +9,7 @@
 
 
 ## Open considerations
-2. avoid recursion (in core elements)
+1. avoid recursion (in core elements)
 1. relationship to concept based models - how to model sense disambiguation under a headword?
 
 
