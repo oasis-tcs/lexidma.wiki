@@ -20,3 +20,4 @@
 
 ## Out of scope
 1. retrodigitisation
+2. circularity of definitions
