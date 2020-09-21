@@ -9,6 +9,11 @@ The situation is really a triangle with Lemon<>Lex-0 zero being more fine graine
 
 # Particular issues
 
+## Business logic checks
+
+### checking on circularity of definitions (?), sub-sensing
+### checking on contradictions in the data model
+
 ## Clarification on the role of link
 Link exists at Entry level, has source and target selector, also an attribute for type of relationship
 
