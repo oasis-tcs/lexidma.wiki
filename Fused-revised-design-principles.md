@@ -12,7 +12,8 @@
 
 ## Open considerations
 
-1. relationship to concept based models - how to model sense disambiguation under a headword?
+1. is the RDF introduced recursion based on the relationship of e.g. "subsense" different from nesting based recursion?
+2. relationship to concept based models - how to model sense disambiguation under a headword?
 
 
 
