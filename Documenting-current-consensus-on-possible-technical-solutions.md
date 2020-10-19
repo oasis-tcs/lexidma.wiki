@@ -14,7 +14,7 @@ The situation is really a triangle with Lemon<>Lex-0 zero being more fine graine
 ### Multiword expressions
 Should not be modelled as subsenses, should be its own hearwords
 ### homographs
-Should not be modelled as subsenses either, a referencing method at the headword/entry level should be developed.
+Should not be modelled as subsenses either, a referencing method at the headword/entry level should be developed. Possibly similar to Wikipedia disambiguation page..
 #### Discussion
 DMLex could be homograph agnostic, this information is addressed automatically via the identity/identification
 Need a cut between homonymy and polysemy..
