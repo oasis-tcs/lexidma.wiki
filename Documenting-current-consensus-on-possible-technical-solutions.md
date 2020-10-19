@@ -9,6 +9,13 @@ The situation is really a triangle with Lemon<>Lex-0 zero being more fine graine
 
 # Particular issues
 
+
+## Subsensing
+### Multiword expressions
+Should not be modelled as subsenses, should be its own hearwords
+### homographs
+### differents POS
+
 ## Business logic checks
 
 ### checking on circularity of definitions (?), sub-sensing
