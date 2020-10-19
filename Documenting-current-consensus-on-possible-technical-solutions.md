@@ -12,7 +12,8 @@ The situation is really a triangle with Lemon<>Lex-0 zero being more fine graine
 
 ## Subsensing
 ### Multiword expressions
-Should not be modelled as subsenses, should be its own hearwords
+Should not be modelled as subsenses, should be its own headwords.
+Needs a cut between example sentences and idioms that constitute their own entries..
 ### homographs
 Should not be modelled as subsenses either, a referencing method at the headword/entry level should be developed. Possibly similar to Wikipedia disambiguation page..
 #### Discussion
