@@ -14,6 +14,7 @@ The situation is really a triangle with Lemon<>Lex-0 zero being more fine graine
 ### Multiword expressions
 Should not be modelled as subsenses, should be its own hearwords
 ### homographs
+Should not be modelled as subsenses either, a referencing method at the headword/entry level should be developed
 ### differents POS
 
 ## Business logic checks
