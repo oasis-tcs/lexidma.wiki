@@ -30,7 +30,7 @@ Need a cut between homonymy and polysemy..
 Link exists at Entry level, has source and target selector, also an attribute for type of relationship
 
 ## POS data model
-Instead of free form text values driven by an authority should be exchanged
+Instead of free form text, values driven by an authority should be exchanged
 
 `lex:NMTOKEN`
 
