@@ -3,6 +3,7 @@
 3. agree a minimal interoperable core (w/o excluding modularity and extensibility)
 1. avoid recursion (in core elements)
 1. prefer relational modeling to nesting
+1. there must be a method to order subsenses and subentries
 4. avoid semantic (logically harmful) circularity in crossreferencing
 
 
