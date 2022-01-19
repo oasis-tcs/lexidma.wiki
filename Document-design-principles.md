@@ -19,13 +19,21 @@ The standard defines the existence of:
 
 So, “objects”, “relations” and “markers” is the vocabulary through which we are expressing our standard. This vocabulary is implementation-independent. In XML they would probably be implemented as XML elements, while in a relational database they would probably be implemented as tables.
 
+# Parents and children
+
+Each object can have up to one parent. The top-level type in DMLex is `LexicographicResource` and all other objects are children or descendants of an instance of that. For each object type, DMLex prescribes the types of objects that ca be its parent and its children.
+
+# Participants
+
+Relations are allowed to have **participants**. The participant in a relation is a reference to an object somwehere in the same `LexicographicResource` (internal links) or in another `LexicographicResource` (external links). For each participant of each relation, DMLex prescribes the object type and and the arity.
+
 # Properties
 
 Objects, relations and markers are allowed to have **properties**. A property are always something atomic and literal, typically a string of text (but certainly *not* a reference to another object). For example, many objects have a property named *text*. An entity can never have more than one property of a given name.
 
 The term “property” is another part of our abstract, implementation-independent vocabulary. In XML, properties would typically be implemented as XML attributes, while in a relational database they would typically be implemented as columns in tables.
 
-# What is and what isn’t a property
+## What is and what isn’t a property
 
 How do we decide that something is a *property* and not an *object* or a *relation*? There are two criteria.
 
@@ -35,7 +43,7 @@ How do we decide that something is a *property* and not an *object* or a *relati
 
 Both criteria need to be met in order for something to be treated in our standard as a property of an object (and not as an object). And, conversely, if something meets both criteria, then our standard must treat it as a property of an object (and not as an object).
 
-# Headwords are properties, not objects
+## Headwords are properties, not objects
 
 In most cases, the fact that we are treating something as a property (and not as an object) will be uncontroversial. The only ocassion when that might be surprising is the fact that we are treating headwords as properties of `Entry` objects (and not as objects).
 
