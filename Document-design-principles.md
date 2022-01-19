@@ -14,7 +14,7 @@ The standard defines the existence of:
     - A relation is something which connects two or more objects in a way other than parent-child. The objects involved in a relation are called its *participants*: the standard defines, for each relation type, objects of which type are allowed to be participants, with what arities, and what *role* they play in the relation. For example, a `SubsenseRelation` is allowed to have exactly one `Sense` as a participant with the role “superordinate sense” and exactly one `Sense` as a participant with the role “subordinate sense”. 
     - A relation can have *properties*. The standard defines, for each relation type, which properties it can have. More about properties below.
 
-- **Marker types** such as `HeadwordMarker`, `PlaceholderMarker.
+- **Marker types** such as `HeadwordMarker`, `PlaceholderMarker`.
     - A marker is an entity which adds inline markup to a property of an object. The standard defines which marker types are allowed to add inline markup to which properties of which object types.
 
 So, “objects”, “relations” and “markers” is the vocabulary through which we are expressing our standard. This vocabulary is implementation-independent. In XML they would probably be implemented as XML elements, while in a relational database they would probably be implemented as tables.
@@ -60,8 +60,6 @@ The names of properties are unique only inside the scope of the entity type they
 # Naming conventions
 
 We use `PascalCase` for the names of entity types and `camelCase` for the names of properties.
-
-The names of relation types always end in `Relation` (eg. `OppositionRelation`). The names of marker types always end in `Marker` (eg. `HeadwordMarker`). There is no prescribed ending for the names of object types.
 
 # Names in DMLex versus names in the implementations
 
