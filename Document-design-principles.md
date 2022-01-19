@@ -10,7 +10,7 @@ The standard defines the existence of:
     - An object can have another object as its *parent* and can have other objects as its *children*: the standard defines which object types are allowed to be parents/children of which other object types and with what arities.
     - An object can have *properties*. The standard defines, for each object type, which properties it can have. More about properties below.
 
-- **Relation types** such as `SubentryRelation`, `SubsenseRelation`, `VariantRelation`.
+- **Relation types** such as `EntrySet`, `SensePair`, `SenseTuple`.
     - A relation is something which connects two or more objects in a way other than parent-child. The objects involved in a relation are called its *participants*: the standard defines, for each relation type, objects of which type are allowed to be participants, with what arities, and what *role* they play in the relation. For example, a `SubsenseRelation` is allowed to have exactly one `Sense` as a participant with the role “superordinate sense” and exactly one `Sense` as a participant with the role “subordinate sense”. 
     - A relation can have *properties*. The standard defines, for each relation type, which properties it can have. More about properties below.
 
