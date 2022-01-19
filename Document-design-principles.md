@@ -21,7 +21,7 @@ So, “objects”, “relations” and “markers” is the vocabulary through w
 
 # Properties
 
-Objects and relations are allowed to have **properties**. A property are always something atomic and literal, typically a string of text (but certainly *not* a reference to another object). For example, many objects have a property named *text*. An entity can never have more than one property of a given name.
+Objects, relations and markers are allowed to have **properties**. A property are always something atomic and literal, typically a string of text (but certainly *not* a reference to another object). For example, many objects have a property named *text*. An entity can never have more than one property of a given name.
 
 The term “property” is another part of our abstract, implementation-independent vocabulary. In XML, properties would typically be implemented as XML attributes, while in a relational database they would typically be implemented as columns in tables.
 
